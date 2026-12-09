@@ -1,10 +1,10 @@
 [
   {
     "scheduled_time": "14:34",
-    "trip_id": "",
+    "trip_id": "1192",
     "status": "On time",
     "delay_minutes": 0,
-    "estimated_arrival_minutes": 41
+    "estimated_arrival_minutes": 30
   },
   {
     "scheduled_time": "15:29",
